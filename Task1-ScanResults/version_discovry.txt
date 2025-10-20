@@ -1,0 +1,16 @@
+##sudo nmap -sS -sV -p 22,53,80,443 192.168.0.1
+
+Starting Nmap 7.95 ( https://nmap.org ) at 2025-10-20 18:19 IST
+Nmap scan report for 192.168.0.1
+Host is up (0.0069s latency).
+
+PORT    STATE SERVICE  VERSION
+22/tcp  open  ssh      Dropbear sshd (protocol 2.0)
+53/tcp  open  domain   ISC BIND 9.18.36
+80/tcp  open  http     BusyBox http 1.19.4
+443/tcp open  ssl/http BusyBox http 1.19.4
+MAC Address: D8:07:B6:B9:93:D8 (TP-Link Technologies)
+Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 1 IP address (1 host up) scanned in 13.45 seconds

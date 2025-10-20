@@ -1,0 +1,50 @@
+# Nmap 7.95 scan initiated Mon Oct 20 16:08:59 2025 as: /usr/lib/nmap/nmap -sS -oN Task1-ScanResults/scan_common.txt 192.168.0.156/24
+Nmap scan report for 192.168.0.1
+Host is up (0.017s latency).
+Not shown: 995 closed tcp ports (reset)
+PORT     STATE SERVICE
+22/tcp   open  ssh
+53/tcp   open  domain
+80/tcp   open  http
+443/tcp  open  https
+1900/tcp open  upnp
+MAC Address: D8:07:B6:B9:93:D8 (TP-Link Technologies)
+
+Nmap scan report for 192.168.0.104
+Host is up (0.019s latency).
+All 1000 scanned ports on 192.168.0.104 are in ignored states.
+Not shown: 1000 closed tcp ports (reset)
+MAC Address: AE:67:59:11:34:67 (Unknown)
+
+Nmap scan report for 192.168.0.153
+Host is up (0.00033s latency).
+All 1000 scanned ports on 192.168.0.153 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+MAC Address: 2C:3B:70:E5:AB:41 (AzureWave Technology)
+
+Nmap scan report for 192.168.0.181
+Host is up (0.038s latency).
+Not shown: 999 closed tcp ports (reset)
+PORT     STATE SERVICE
+8000/tcp open  http-alt
+MAC Address: 02:7C:91:7A:A7:D1 (Unknown)
+
+Nmap scan report for 192.168.0.187
+Host is up (0.084s latency).
+All 1000 scanned ports on 192.168.0.187 are in ignored states.
+Not shown: 1000 closed tcp ports (reset)
+MAC Address: C2:AF:FC:82:2F:03 (Unknown)
+
+Nmap scan report for 192.168.0.190
+Host is up (0.013s latency).
+All 1000 scanned ports on 192.168.0.190 are in ignored states.
+Not shown: 1000 closed tcp ports (reset)
+MAC Address: 3C:20:F6:62:CA:96 (Samsung Electronics)
+
+Nmap scan report for 192.168.0.156
+Host is up (0.0000020s latency).
+Not shown: 999 closed tcp ports (reset)
+PORT   STATE SERVICE
+80/tcp open  http
+
+# Nmap done at Mon Oct 20 16:09:40 2025 -- 256 IP addresses (7 hosts up) scanned in 41.01 seconds

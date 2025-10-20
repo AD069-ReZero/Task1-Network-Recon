@@ -1,0 +1,19 @@
+# Nmap 7.95 scan initiated Mon Oct 20 16:04:23 2025 as: /usr/lib/nmap/nmap -sn -oN Task1-ScanResults/discovery_hosts.txt 192.168.0.156/24
+Nmap scan report for 192.168.0.1
+Host is up (0.023s latency).
+MAC Address: D8:07:B6:B9:93:D8 (TP-Link Technologies)
+Nmap scan report for 192.168.0.153
+Host is up (0.00033s latency).
+MAC Address: 2C:3B:70:E5:AB:41 (AzureWave Technology)
+Nmap scan report for 192.168.0.176
+Host is up (0.17s latency).
+MAC Address: FE:10:53:AD:4B:DC (Unknown)
+Nmap scan report for 192.168.0.181
+Host is up (0.17s latency).
+MAC Address: 02:7C:91:7A:A7:D1 (Unknown)
+Nmap scan report for 192.168.0.187
+Host is up (0.14s latency).
+MAC Address: C2:AF:FC:82:2F:03 (Unknown)
+Nmap scan report for 192.168.0.156
+Host is up.
+# Nmap done at Mon Oct 20 16:04:26 2025 -- 256 IP addresses (6 hosts up) scanned in 2.73 seconds

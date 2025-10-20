@@ -1,0 +1,12 @@
+## PCAP Evidence
+
+- File: Task1-ScanResults/scan_capture_syns.pcap
+- Created using Wireshark during `sudo nmap -sS -p 22,80,443 192.168.0.153`
+- Capture filter: `host 192.168.0.1 and tcp`
+- Shows: SYN packets from the scanner and SYN/ACK or RST responses from the target — proof of a TCP SYN scan.
+- Privacy: Contains only SYN/SYN-ACK/RST packets, no user data.
+
+
+## Flags
+- tcp.flags.syn == 1 && tcp.flags.ack == 0
+- tcp.flags.syn == 1 && tcp.flags.ack == 1
